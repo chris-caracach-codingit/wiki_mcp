@@ -1,0 +1,19 @@
+---
+title: {{ name }}
+status: active
+created: {{ date }}
+tags: {{ tags | default([]) | tojson }}
+---
+
+# {{ name }}
+
+## Goal
+{{ goal }}
+{% if scope %}
+## Scope
+{{ scope }}
+{% endif %}
+## Status
+just started
+
+## Notes
